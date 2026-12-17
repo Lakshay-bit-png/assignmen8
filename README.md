@@ -63,3 +63,4 @@ python3 -m unittest -v       # 70 tests
 - **Unknown argument names are rejected,** not ignored, so a model cannot pass `role` or `include_internal_notes` and believe it took effect.
 - **HTTP.** Every tool outcome, refusals included, is HTTP 200, and `ok` carries the result. Only malformed JSON (400) and unknown paths (404) use other codes. `GET /tools` returns `{"tools": [{name, description, input_schema}]}`.
 - **"Now"** is `meta.json`'s value, never the system clock.
+# assignmen8
